@@ -1,1 +1,1 @@
-console.log("Application Started");
+console.log("Legacy UI Added");
